@@ -1,0 +1,5 @@
+MODEL_NAME = "llama3"
+TEMPERATURE = 0.1
+
+WORK_START = "09:00"
+WORK_END = "18:00"
